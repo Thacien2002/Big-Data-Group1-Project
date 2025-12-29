@@ -1,10 +1,8 @@
 # Big Data Project – Group 1
 
-## 📌 Project Title
 **Big Data Analytics Project (Group 1 Assignment)**
 
-
-## 📖 Project Overview
+## Project Overview
 This project was developed as part of a **Big Data course assignment**.  
 The main goal of the project is to apply **big data concepts, tools, and analytical techniques** to real-world data in order to extract meaningful insights, support decision-making, and demonstrate practical data processing skills.
 
@@ -12,7 +10,7 @@ The project covers data collection, data preprocessing, analysis, and visualizat
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 The specific objectives of this project are to:
 - Understand and apply big data concepts
 - Process large datasets efficiently
